@@ -2,94 +2,107 @@
 
 ## WEEK 1 – PROJECT SETUP AND DOCUMENTATION
 
-
 ---
 
 ## 1. PROJECT OVERVIEW
 
-The Student Course Management and Learning Progress Tracking System is a web-based application developed to make online learning more organized and convenient. It provides a platform where students can explore courses, access study resources, and monitor their learning activities.
+The Student Course Management and Learning Progress Tracking System is a web-based application designed to simplify the process of managing educational courses and student learning activities.
 
-The system also helps administrators organize course information and maintain student learning records.
+The application provides students with facilities to explore courses, register for selected subjects, access learning materials, and monitor their course completion status.
+
+It also provides administrative facilities to maintain student details, organize course information, and manage academic records efficiently.
 
 ## 2. PROBLEM STATEMENT
 
-Managing different courses and keeping track of academic activities can be challenging for students. They may find it difficult to organize course details, remember learning tasks, and identify their progress.
+Managing student course information and monitoring learning activities can be difficult when different records are maintained separately.
 
-Similarly, managing student information and course records manually can require considerable time and effort.
+Students may face difficulties in finding course details, keeping track of registered subjects, and understanding their learning progress.
 
-Therefore, this project proposes a centralized system that brings course-related activities and learning progress information together in one place.
+Administrators may also spend more time maintaining student information and updating course records manually.
+
+This project aims to develop a centralized web application that makes course management and student progress monitoring easier and more efficient.
 
 ## 3. PROJECT OBJECTIVES
 
-- To provide a common platform for students and administrators.
-- To make course information easily accessible.
-- To simplify student course registration.
-- To organize learning resources systematically.
-- To help students understand their learning progress.
-- To make course administration easier.
-- To improve the overall learning management process.
+- To develop a centralized platform for managing educational courses.
+- To provide students with easy access to course information.
+- To simplify the course registration process.
+- To maintain student and course details.
+- To provide access to educational materials.
+- To monitor student learning activities.
+- To help administrators manage academic records.
+- To improve the efficiency of course management.
 
 ## 4. MAIN FEATURES
 
-### MODULE 1: STUDENT ACCOUNT MANAGEMENT
+### MODULE 1: USER REGISTRATION AND LOGIN
 
-- Create a student account.
-- Log in and log out.
-- Manage personal profile information.
+- Create new student accounts.
+- Provide login and logout facilities.
+- Validate user credentials.
+- Maintain student profile information.
 
-### MODULE 2: COURSE INFORMATION
+### MODULE 2: COURSE MANAGEMENT
 
-- Display available courses.
-- View course descriptions and details.
-- Search for courses based on interest.
-- Update course information.
+- Add new courses.
+- View available courses.
+- Edit existing course details.
+- Delete unnecessary courses.
+- Organize courses based on categories.
 
-### MODULE 3: COURSE REGISTRATION
+### MODULE 3: COURSE ENROLLMENT
 
-- Select courses for learning.
-- Register for selected courses.
+- Browse available courses.
+- Select courses for registration.
+- Enroll in selected courses.
 - View registered courses.
 
-### MODULE 4: LEARNING RESOURCES
+### MODULE 4: LEARNING MATERIALS
 
-- Access course-related study materials.
-- View learning topics.
-- Organize resources according to courses.
+- Provide course-related learning resources.
+- Display study materials.
+- Organize learning content by subject.
+- Allow students to access course materials.
 
-### MODULE 5: PROGRESS MONITORING
+### MODULE 5: LEARNING PROGRESS TRACKING
 
-- Maintain records of learning activities.
-- Identify completed learning tasks.
-- View individual learning progress.
+- Record student learning activities.
+- Update course completion status.
+- Display completed and pending lessons.
+- Monitor individual student progress.
 
-### MODULE 6: ADMINISTRATION
+### MODULE 6: ADMIN MANAGEMENT
 
 - Manage student information.
-- Maintain course details.
-- Review student registrations.
-- Monitor learning activities.
+- Maintain course records.
+- Monitor student registrations.
+- Update course information.
+- View student learning details.
 
-### MODULE 7: NOTIFICATIONS
+### MODULE 7: NOTIFICATION MANAGEMENT
 
-- Display important course updates.
-- Inform students about learning activities.
-- Provide registration-related updates.
+- Display course announcements.
+- Provide enrollment updates.
+- Share important learning information.
+- Notify students about academic activities.
 
 ## 5. TECHNOLOGY STACK
 
 | LAYER | TECHNOLOGY |
 |---|---|
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Python (Flask) |
+| Frontend | HTML5, CSS3, JavaScript |
+| Backend | Java |
+| Web Technologies | JSP, Servlets |
 | Database | MySQL |
-| Development Tool | Visual Studio Code |
-| Version Control | Git |
-| Repository Hosting | GitHub |
+| Database Connectivity | JDBC |
+| IDE | Eclipse IDE |
+| Server | Apache Tomcat |
+| Version Control | Git, GitHub |
 
 ## 6. EXPECTED OUTCOME
 
-The project is expected to provide an organized learning platform where students can manage their courses and understand their learning progress. It will also help administrators maintain course and student information in a systematic manner.
+The project is expected to deliver a web-based application that helps students access educational courses and monitor their learning activities. It will also provide administrators with an organized way to maintain course information and student records.
 
 ## 7. CONCLUSION
 
-The Student Course Management and Learning Progress Tracking System aims to improve the way students access courses and manage their learning activities. By bringing important academic activities into a single platform, the project will support a more organized and convenient learning experience.
+The Student Course Management and Learning Progress Tracking System aims to make educational activities more organized through a centralized web application. By using Java-based web technologies and a database management system, the project provides a structured approach to course administration and student progress monitoring.
